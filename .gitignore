@@ -1,0 +1,18 @@
+# Recreatable artifacts are kept local only, so the public repo cannot be used to
+# copy or reproduce the manuscript or its results.
+overleaf/
+traces/
+data/
+plots/
+graphify-out/
+.DS_Store
+__pycache__/
+*.pyc
+.serena/
+*.bak
+tmp/
+
+# raw external benchmark downloads (65 MB); parsed copies live in data/natural_*.jsonl
+data/ext/
+
+.env
